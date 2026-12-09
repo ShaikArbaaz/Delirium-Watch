@@ -59,7 +59,7 @@ The application can be accessed through a web browser on a computer or
 mobile device.
 
 **Live application:**\
-https://deliriumwatch-3i13.onrender.com
+[Delirium-Watch](https://deliriumwatch-3i13.onrender.com)
 
 ------------------------------------------------------------------------
 
@@ -402,7 +402,7 @@ hosting provider's environment-variable settings.
 1.  Clone the repository:
 
 ``` bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/ShaikArbaaz/Delirium-Watch.git
 ```
 
 2.  Move into the project directory:
